@@ -1,0 +1,8 @@
+# Build solution
+dotnet build Steamless.sln -c Release
+
+# Run CLI
+dotnet run --project .\src\Steamless.CLI -c Release -- <options>
+
+# Run GUI
+dotnet run --project .\src\Steamless -c Release
